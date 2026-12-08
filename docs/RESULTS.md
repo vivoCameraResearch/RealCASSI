@@ -12,28 +12,16 @@
 
 ## 2. RealCASSI-Benchmark (10 scenes)
 
-| Setting | PSNR (dB) | SSIM | SAM (deg) |
-|---|---|---|---|
-| Paper table | 31.371 | 0.897 | 7.835 |
-| Released weights, fixed benchmark inputs | 31.3864 | 0.8983 | 7.4582 |
+Evaluate the released checkpoint on the fixed benchmark inputs:
 
-The metrics are computed against `label_deg` (the PSF-blurred GT), consistent with the
-training target. The small gap to the paper table comes from the random settings.
+```bash
+bash scripts/run_paper_eval.sh
+```
 
-Per scene (`results/paper_degraded/metrics_per_scene.txt`):
-
-| # | Scene | PSNR (dB) | SSIM | SAM (deg) |
-|---|---|---|---|---|
-| 0 | 3 | 32.5955 | 0.9089 | 8.4171 |
-| 1 | 4 | 31.8434 | 0.9011 | 8.7966 |
-| 2 | 5 | 32.2607 | 0.9259 | 6.4333 |
-| 3 | 8 | 39.7240 | 0.9783 | 5.5805 |
-| 4 | 11 | 28.7930 | 0.8736 | 7.2822 |
-| 5 | 12 | 31.3900 | 0.9221 | 6.8833 |
-| 6 | 14 | 27.5989 | 0.8206 | 8.1590 |
-| 7 | 21 | 29.8330 | 0.9078 | 8.6632 |
-| 8 | 23 | 32.1692 | 0.9306 | 7.2265 |
-| 9 | 24 | 27.6561 | 0.8138 | 7.1405 |
+`Test_Benchmark.py` writes `metrics_all_pkl.txt`, `metrics_per_scene.txt` and the RGB
+figures to `results/paper_degraded/`. Metrics are computed against `label_deg` (the
+PSF-blurred GT), consistent with the training target. The numbers reported in the paper
+are summarised in the main README table.
 
 ## 3. Real-captured scenes
 

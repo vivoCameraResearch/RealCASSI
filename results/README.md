@@ -1,6 +1,6 @@
 # results/
 
-Paper results of the released checkpoint `realcassi.pkl` (epoch 202).
+Outputs produced by the released checkpoint `realcassi.pkl` (epoch 202).
 
 Metrics follow the protocol used in this repository: PSNR = full-cube MSE,
 SSIM = mean of per-band 2D SSIM, SAM = pixel-wise spectral angle.
@@ -8,13 +8,9 @@ SSIM = mean of per-band 2D SSIM, SAM = pixel-wise spectral angle.
 ## paper_degraded/ (KAIST, degraded)
 
 Produced by `Test_Benchmark.py` on the **fixed precomputed inputs**
-(`data/KAIST_512_Test/meas/` + `label_deg/`, PSF sigma = 1.0 + noise 0.03):
-
-| Setting | PSNR (dB) | SSIM | SAM (deg) |
-|---|---|---|---|
-| RealCASSI-Benchmark (fixed inputs) | 31.3864 | 0.8983 | 7.4582 |
-
-Metrics are computed against `label_deg` (the PSF-blurred GT). 
+(`data/KAIST_512_Test/meas/` + `label_deg/`, PSF sigma = 1.0 + noise 0.03). Metrics are
+computed against `label_deg` (the PSF-blurred GT), consistent with the training target;
+run `bash scripts/run_paper_eval.sh` to regenerate everything below.
 
 Contents:
 

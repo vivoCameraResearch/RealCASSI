@@ -161,8 +161,6 @@ better). Method names link to the official code repositories.
 - **Mat** = reconstructed HSI cube (`.mat`), **RGB** = rendered figures.
 - Baselines' simulated and real-scene results are being uploaded to the cloud disk; the
   links replace the `Coming soon` placeholders once the upload is ready.
-- The released checkpoint reproduces **31.3864 dB / 0.8983 / 7.4582°** on the fixed
-  benchmark inputs, see [docs/RESULTS.md](docs/RESULTS.md) for per-scene numbers.
 
 ---
 
@@ -173,7 +171,7 @@ better). Method names link to the official code repositories.
 | [docs/INSTALL.md](docs/INSTALL.md) | environment, Stable Diffusion weights, directory layout, GPU selection |
 | [docs/DATA.md](docs/DATA.md) | data layout, RealCASSI-Benchmark definition, degradation parameters, training data |
 | [docs/USAGE.md](docs/USAGE.md) | training, the three evaluation modes, outputs, metric definition, self-check |
-| [docs/RESULTS.md](docs/RESULTS.md) | per-scene results, released artifacts, baselines (papers + repos), reproduction |
+| [docs/RESULTS.md](docs/RESULTS.md) | released artifacts, evaluation protocol, baselines (papers + repos), reproduction |
 
 ---
 
