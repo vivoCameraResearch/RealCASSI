@@ -1,0 +1,68 @@
+{
+  "name": "RealCASSI-Benchmark",
+  "version": "1.0",
+  "created": "2026-12-07T15:55:38",
+  "scenes": [
+    3,
+    4,
+    5,
+    8,
+    11,
+    12,
+    14,
+    21,
+    23,
+    24
+  ],
+  "num_scenes": 10,
+  "spatial_size": [
+    512,
+    512
+  ],
+  "bands": 28,
+  "len_shift": 2,
+  "measurement_shape": [
+    512,
+    566
+  ],
+  "wavelength_nm": [
+    450,
+    650
+  ],
+  "files": {
+    "gt": "*.mat (key='HSI')",
+    "mask": "mat/mask.mat (key='mask')",
+    "measurement": "meas/scene{id}.mat (key='meas')",
+    "reference": "label_deg/scene{id}.mat (key='label')",
+    "mask_deg": "mask_deg.mat (key='mask_deg')"
+  },
+  "degradation": {
+    "psf_sigma": 1.0,
+    "noise_std": 0.03,
+    "qe": 0.4,
+    "bit": 2048,
+    "scale": 1.2,
+    "mask_edge_soft_px": 0.2,
+    "mask_poly_tx": [
+      0.0,
+      0.005,
+      0.0
+    ],
+    "mask_poly_ty": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "t_open": 0.98,
+    "t_close": 0.01
+  },
+  "generation_seed": 42,
+  "measurement_source": "frozen from the original online evaluation run (global seed 42)",
+  "frozen_at": "2026-12-07T15:55:38",
+  "metrics": {
+    "PSNR": "full-cube MSE",
+    "SSIM": "mean of per-band 2D SSIM",
+    "SAM": "pixel-wise spectral angle in degrees"
+  },
+  "reference_note": "Metrics are computed against label_deg (PSF-blurred GT)."
+}

@@ -1,0 +1,11 @@
+checkpoint	scene	PSNR(dB)	SSIM	SAM
+realcassi	0	32.5955	0.9089	8.4171
+realcassi	1	31.8434	0.9011	8.7966
+realcassi	2	32.2607	0.9259	6.4333
+realcassi	3	39.7240	0.9783	5.5805
+realcassi	4	28.7930	0.8736	7.2822
+realcassi	5	31.3900	0.9221	6.8833
+realcassi	6	27.5989	0.8206	8.1590
+realcassi	7	29.8330	0.9078	8.6632
+realcassi	8	32.1692	0.9306	7.2265
+realcassi	9	27.6561	0.8138	7.1405

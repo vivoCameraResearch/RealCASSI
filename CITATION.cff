@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or the RealCASSI-Benchmark, please cite the paper below."
+title: "RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion"
+type: software
+authors:
+  - family-names: Leng
+    given-names: Yihong
+  - family-names: Zheng
+    given-names: Siming
+  - family-names: Chen
+    given-names: Jinwei
+  - family-names: Li
+    given-names: Bo
+  - family-names: Li
+    given-names: Jiaojiao
+  - family-names: Jiang
+    given-names: Peng-Tao
+repository-code: "https://github.com/vivoCameraResearch/RealCASSI"
+license: Apache-2.0
+year: 2026
+identifiers:
+  - type: other
+    value: "arXiv:2612.06717"
+    description: "arXiv preprint"

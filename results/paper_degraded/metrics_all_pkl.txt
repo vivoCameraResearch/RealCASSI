@@ -1,0 +1,2 @@
+epoch	PSNR(dB)	SSIM	SAM	ckpt_path	date
+final	31.3864	0.8983	7.4582	./checkpoints/realcassi.pkl	2026-12-07 15:59:21

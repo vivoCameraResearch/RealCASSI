@@ -1,0 +1,18 @@
+# Normalise line endings in the repository
+* text=auto eol=lf
+
+# Shell / Python sources
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+
+# Binary assets
+*.mat  binary
+*.pkl  binary
+*.pth  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
