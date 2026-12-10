@@ -290,7 +290,6 @@ def main():
     with torch.no_grad():
         for j in range(opt.scene_num):
             meas = HR_HSI[:, :, j]
-            # 真实场景的曝光缩放：scene 1 / 3 使用 0.4，其余使用 0.6
             exposure = 0.4 if j in (1, 3) else 0.6
             meas = meas / meas.max() * exposure
 
