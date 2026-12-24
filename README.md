@@ -1,4 +1,4 @@
-# RealCASSI
+# RealCASSI (AAAI27 Oral)
 
 **RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion**
 
