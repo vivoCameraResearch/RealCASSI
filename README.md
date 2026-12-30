@@ -27,7 +27,8 @@ Jiaojiao Li<sup>1</sup>, Peng-Tao Jiang<sup>2</sup>
 
 ## 📢 News
 
-- **2026.12** — 🎉 **RealCASSI is accepted to AAAI 2027.**
+- **2026.1** — Cloud-disk links are released. 
+- **2026.12** — 🎉 **RealCASSI is accepted to AAAI 2027(Oral).**
 - **2026.12** — The paper is on arXiv: [arXiv:2612.06717](https://arxiv.org/abs/2612.06717);
   project page: <https://superiorleo.github.io/RealCASSI/>.
 - **2026.12** — Release of the training/testing code, the released checkpoint
