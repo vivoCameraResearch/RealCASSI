@@ -127,7 +127,7 @@ scripts work out of the box.
 | **RealCASSI-Benchmark** | Fixed 10-scene benchmark: GT + mask + `meas/` + `label_deg/` + `benchmark.json` | ~530 MB | [RealCASSI](https://pan.baidu.com/s/18GyLqAWKTxOW7DcA5OrN5g) 提取码: 0108 |
 | **RealCASSI weights** | `realcassi.pkl` (final model, epoch 202) | ~90 MB | [pkl](https://pan.baidu.com/s/1ukQ84YX6-IycUlk0Jijdww) 提取码: 0108|
 | **Results** | Simulated reconstruction HSIs (`.mat`, key `res`) and comparison figures of ours  | ~6.6 GB | [RealCASSI](https://pan.baidu.com/s/17tCxry7K_x5VftOgsZ1AfQ) 提取码: 0108|
-| **Results** | Real reconstruction HSIs (`.mat`, key `res`) and comparison figures of ours  | ~6.6 GB | [REAL](https://pan.baidu.com/s/1D-IVTszzlmDp-NAUKDiV8g) 提取码: 0108|
+| **Results** | Real reconstruction HSIs (`.mat`, key `res`) and comparison figures of ours  | ~6.6 GB | [REAL](https://pan.baidu.com/s/18kQHks-IzXR4_SszOz7H2A) 提取码: 0108|
 
 
 **Only our own weights are released.** External dependencies (not included):
